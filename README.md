@@ -1,2 +1,2 @@
 I am learing the c programmer. 
-# xuhngyng.github.io
+# xuhng-yng.github.io
